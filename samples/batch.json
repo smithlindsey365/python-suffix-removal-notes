@@ -1,0 +1,14 @@
+[
+  {
+    "text": "report.csv",
+    "suffix": ".csv"
+  },
+  {
+    "text": "archive.csv.gz",
+    "suffix": ".csv"
+  },
+  {
+    "text": "hello",
+    "suffix": ""
+  }
+]
